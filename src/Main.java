@@ -1,11 +1,31 @@
+// ============================================================
+// IMPORTAÇÕES: "ferramentas emprestadas" do Java.
+// Sem elas, o programa não conhece a lista nem o leitor de teclado.
+// ============================================================
+import java.util.ArrayList; // ferramenta para criar listas que crescem
+import java.util.Scanner;   // ferramenta para ler o que o usuário digita
 
-import java.util.Scanner;
 
+// ============================================================
+// A "FICHA" DA TAREFA
+// Pense numa ficha de papel: cada tarefa tem um texto escrito
+// nela e uma caixinha para marcar se já foi feita.
+// ============================================================
+class Tarefa {
 
-    public class Main {
+    // O texto da tarefa (ex.: "Estudar Java")
+    String descricao;
 
+    // A "lâmpada": true = tarefa feita, false = tarefa pendente
+    boolean concluida;
 
-   public static void main (String[]args) {
+    // Esta parte é o "molde" que cria uma ficha nova.
+    // Ao criar, já recebemos o texto da tarefa.
+    Tarefa(String descricao) {
+        this.descricao = descricao; // guarda o texto na ficha
+        this.concluida = false;     // toda tarefa nova começa pendente
+    }
+}
 
        Scanner scanner = new Scanner(System.in);
 
@@ -15,6 +35,10 @@ import java.util.Scanner;
        System.out.println("-----------DEV DIÁRIO----------");
        System.out.println("-------------------------------");
 
+// ============================================================
+// A CLASSE PRINCIPAL: o "prédio" onde o programa mora
+// ============================================================
+public class Main {
 
        //Cabeçalho
 
